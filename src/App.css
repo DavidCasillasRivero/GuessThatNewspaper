@@ -1,0 +1,115 @@
+.selectors-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.selector-pill {
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  cursor: grab;
+  user-select: none;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.selector-pill:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.selector-pill:active {
+  cursor: grabbing;
+  transform: scale(0.95);
+}
+
+.items-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.item-box {
+  flex: 1;
+  border: 2px dashed #ccc;
+  padding: 1rem;
+  border-radius: 4px;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: border-color 0.2s, background-color 0.2s;
+  position: relative;
+}
+
+.item-box.drag-over {
+  border-color: #007bff;
+  background-color: #e7f3ff;
+}
+
+.assigned-selector {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background-color: #28a745;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  cursor: grab;
+  user-select: none;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.assigned-selector:hover {
+  background-color: #218838;
+  transform: scale(1.1);
+}
+
+.assigned-selector:active {
+  cursor: grabbing;
+}
+
+.item-header {
+  margin-top: 0.5rem;
+}
+
+/* Screen reader only content */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Keyboard focus styles */
+button:focus-visible,
+.selector-pill:focus-visible,
+.item-box:focus-visible,
+.assigned-selector:focus-visible {
+  outline: 3px solid #007bff;
+  outline-offset: 2px;
+}
+
+button:focus:not(:focus-visible),
+.selector-pill:focus:not(:focus-visible),
+.item-box:focus:not(:focus-visible),
+.assigned-selector:focus:not(:focus-visible) {
+  outline: none;
+}

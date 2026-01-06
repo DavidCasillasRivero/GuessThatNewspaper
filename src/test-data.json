@@ -1,0 +1,153 @@
+[
+  {
+    "date": "20240115",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20240115000000/https://www.elmundo.es/",
+        "header": "La economía española crece un 2,5% en 2023 pese a la inflación"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20240115000000/https://elpais.com/",
+        "header": "El Gobierno aprueba el nuevo plan de vivienda con ayudas de hasta 20.000 euros"
+      }
+    ]
+  },
+  {
+    "date": "20240220",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20240220000000/https://www.elmundo.es/",
+        "header": "La sequía obliga a restricciones de agua en varias comunidades autónomas"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20240220000000/https://elpais.com/",
+        "header": "La inteligencia artificial revoluciona el sector sanitario español"
+      }
+    ]
+  },
+  {
+    "date": "20240310",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20240310000000/https://www.elmundo.es/",
+        "header": "El turismo internacional alcanza récords históricos en España"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20240310000000/https://elpais.com/",
+        "header": "Nuevas medidas contra el cambio climático en las ciudades españolas"
+      }
+    ]
+  },
+  {
+    "date": "20240405",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20240405000000/https://www.elmundo.es/",
+        "header": "La educación pública recibe una inversión récord de 3.000 millones"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20240405000000/https://elpais.com/",
+        "header": "Los jóvenes españoles lideran el emprendimiento tecnológico en Europa"
+      }
+    ]
+  },
+  {
+    "date": "20240512",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20240512000000/https://www.elmundo.es/",
+        "header": "El deporte español consigue 15 medallas en los Juegos Europeos"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20240512000000/https://elpais.com/",
+        "header": "La cultura española celebra su día internacional con eventos en todo el país"
+      }
+    ]
+  },
+  {
+    "date": "20240618",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20240618000000/https://www.elmundo.es/",
+        "header": "Las energías renovables superan el 50% de la producción eléctrica"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20240618000000/https://elpais.com/",
+        "header": "La investigación científica española logra avances en medicina personalizada"
+      }
+    ]
+  },
+  {
+    "date": "20240725",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20240725000000/https://www.elmundo.es/",
+        "header": "El empleo crece por séptimo mes consecutivo con 200.000 nuevos puestos"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20240725000000/https://elpais.com/",
+        "header": "La movilidad sostenible transforma las ciudades españolas"
+      }
+    ]
+  },
+  {
+    "date": "20240830",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20240830000000/https://www.elmundo.es/",
+        "header": "La innovación tecnológica atrae inversión extranjera a España"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20240830000000/https://elpais.com/",
+        "header": "El patrimonio cultural español recibe reconocimiento internacional"
+      }
+    ]
+  },
+  {
+    "date": "20240914",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20240914000000/https://www.elmundo.es/",
+        "header": "La sanidad pública mejora sus tiempos de espera en todas las comunidades"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20240914000000/https://elpais.com/",
+        "header": "La igualdad de género avanza en el sector empresarial español"
+      }
+    ]
+  },
+  {
+    "date": "20241022",
+    "items": [
+      {
+        "domain": "elmundo.es",
+        "url": "/web/20241022000000/https://www.elmundo.es/",
+        "header": "España lidera la transición energética en la Unión Europea"
+      },
+      {
+        "domain": "elpais.com",
+        "url": "/web/20241022000000/https://elpais.com/",
+        "header": "La digitalización acelera la modernización de la administración pública"
+      }
+    ]
+  }
+]
+
